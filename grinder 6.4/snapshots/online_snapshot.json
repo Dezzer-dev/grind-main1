@@ -1,0 +1,4130 @@
+{
+  "futures": {
+    "BTC": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "ETH": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "BCH": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "XRP": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "LTC": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "TRX": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "ETC": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "LINK": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "XLM": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "ADA": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "XMR": [
+      "MEXC",
+      "Binance"
+    ],
+    "DASH": [
+      "MEXC",
+      "Binance",
+      "Bybit"
+    ],
+    "ZEC": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "XTZ": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "BNB": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "ATOM": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "ONT": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "IOTA": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "BAT": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "VET": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "NEO": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "QTUM": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "IOST": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "THETA": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "ALGO": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "ZIL": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "KNC": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "ZRX": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "COMP": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "DOGE": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "SXP": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "KAVA": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "BAND": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "RLC": [
+      "MEXC",
+      "Binance",
+      "Bybit"
+    ],
+    "SNX": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "DOT": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "YFI": [
+      "MEXC",
+      "Binance",
+      "OKX"
+    ],
+    "CRV": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "TRB": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "RUNE": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "SUSHI": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "EGLD": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "SOL": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "ICX": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "STORJ": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "UNI": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "AVAX": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "ENJ": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "FLM": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "KSM": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "NEAR": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "AAVE": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "FIL": [
+      "OKX",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "RSR": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "LRC": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "BEL": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "AXS": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "ZEN": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "SKL": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "GRT": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "1INCH": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "CHZ": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "SAND": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "ANKR": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "RVN": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "SFP": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "COTI": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "CHR": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "MANA": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "ALICE": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "HBAR": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "ONE": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "DENT": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "CELR": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "HOT": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "MTL": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "OGN": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "NKN": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "1000SHIB": [
+      "Binance"
+    ],
+    "GTC": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "BTCDOM": [
+      "Binance"
+    ],
+    "IOTX": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "C98": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "MASK": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "ATA": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "DYDX": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "1000XEC": [
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "GALA": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "CELO": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "AR": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "ARPA": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "CTSI": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "LPT": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "ENS": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "PEOPLE": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "ROSE": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "DUSK": [
+      "MEXC",
+      "Binance",
+      "Bybit"
+    ],
+    "FLOW": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "IMX": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "API3": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "GMT": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "APE": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "WOO": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "JASMY": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "OP": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "INJ": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "STG": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "SPELL": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "1000LUNC": [
+      "Binance",
+      "Bybit"
+    ],
+    "LUNA2": [
+      "Binance",
+      "Bybit"
+    ],
+    "LDO": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "ICP": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "APT": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "QNT": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "FET": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "FXS": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "HOOK": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "MAGIC": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "T": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "HIGH": [
+      "MEXC",
+      "Binance",
+      "Bybit"
+    ],
+    "MINA": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "ASTR": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "PHB": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "GMX": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "CFX": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "STX": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "ACH": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "SSV": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "CKB": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "PERP": [
+      "MEXC",
+      "Binance",
+      "Bybit"
+    ],
+    "TRU": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "LQTY": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "USDC": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "ID": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "ARB": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "JOE": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "TLM": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "RDNT": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "HFT": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "XVS": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "BLUR": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "EDU": [
+      "MEXC",
+      "Binance",
+      "Bybit"
+    ],
+    "SUI": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "1000PEPE": [
+      "Binance",
+      "Bybit"
+    ],
+    "1000FLOKI": [
+      "Binance",
+      "Bybit"
+    ],
+    "UMA": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "NMR": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "MAV": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "XVG": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "WLD": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "PENDLE": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "ARKM": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "AGLD": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "YGG": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "DODOX": [
+      "Binance"
+    ],
+    "BNT": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "OXT": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "SEI": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "CYBER": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "ARK": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "BICO": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "BIGTIME": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "WAXP": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "BSV": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "RIF": [
+      "MEXC",
+      "Binance",
+      "Bybit"
+    ],
+    "POLYX": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "GAS": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "POWR": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "TIA": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "CAKE": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "MEME": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "TWT": [
+      "MEXC",
+      "Binance"
+    ],
+    "TOKEN": [
+      "MEXC",
+      "Binance"
+    ],
+    "ORDI": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "STEEM": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "ILV": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "NTRN": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "KAS": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "BEAMX": [
+      "MEXC",
+      "Binance"
+    ],
+    "1000BONK": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "PYTH": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "SUPER": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "USTC": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "ONG": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "ETHW": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "JTO": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "1000SATS": [
+      "Binance",
+      "Bitget"
+    ],
+    "AUCTION": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "1000RATS": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "ACE": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "MOVR": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "NFP": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "AI": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "XAI": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "WIF": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "MANTA": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "ONDO": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "LSK": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "ALT": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "JUP": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "ZETA": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "RONIN": [
+      "Binance",
+      "Bybit"
+    ],
+    "DYM": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "OM": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "PIXEL": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "STRK": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "GLM": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "PORTAL": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "TON": [
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "AXL": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "MYRO": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "METIS": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "AEVO": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "VANRY": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "BOME": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "ETHFI": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "ENA": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "W": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "TNSR": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "SAGA": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "TAO": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "REZ": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "BB": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "NOT": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "TURBO": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "IO": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "ZK": [
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "MEW": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "LISTA": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "ZRO": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "RENDER": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "BANANA": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "RARE": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "G": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "SYN": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "SYS": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "VOXEL": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "BRETT": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "POPCAT": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "SUN": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "DOGS": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "MBOX": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "CHESS": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "FLUX": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "QUICK": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "RPL": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "POL": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "1MBABYDOGE": [
+      "Binance",
+      "Bitget"
+    ],
+    "NEIRO": [
+      "Binance",
+      "OKX"
+    ],
+    "KDA": [
+      "MEXC",
+      "Binance"
+    ],
+    "FIDA": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "FIO": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "CATI": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "GHST": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "HMSTR": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "REI": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "COS": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "EIGEN": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "DIA": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "1000CAT": [
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "SCR": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "GOAT": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "MOODENG": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "SAFE": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "SANTOS": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "PONKE": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "COW": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "CETUS": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "1000000MOG": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "GRASS": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "DRIFT": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "SWELL": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "ACT": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "PNUT": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "HIPPO": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "1000X": [
+      "Binance",
+      "Bybit"
+    ],
+    "DEGEN": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "BAN": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "AKT": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "SCRT": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "1000CHEEMS": [
+      "Binance"
+    ],
+    "1000WHY": [
+      "Binance"
+    ],
+    "THE": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "MORPHO": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "CHILLGUY": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "KAIA": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "AERO": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "ACX": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "ORCA": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "MOVE": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "RAYSOL": [
+      "Binance"
+    ],
+    "KOMA": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "VIRTUAL": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "SPX": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "ME": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "AVA": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "DEGO": [
+      "MEXC",
+      "Binance"
+    ],
+    "VELODROME": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "MOCA": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "VANA": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "PENGU": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "LUMIA": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "USUAL": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "AIXBT": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "FARTCOIN": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "KMNO": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "CGPT": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "HIVE": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "DEXE": [
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "PHA": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "DF": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "GRIFFAIN": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "AI16Z": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "ZEREBRO": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "BIO": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "COOKIE": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "ALCH": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "SWARMS": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "SONIC": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "D": [
+      "MEXC",
+      "Binance"
+    ],
+    "PROM": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "S": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "SOLV": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "ARC": [
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "AVAAI": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "TRUMP": [
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "MELANIA": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "VTHO": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "ANIME": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "VINE": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "PIPPIN": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "VVV": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "BERA": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "TST": [
+      "MEXC",
+      "Binance"
+    ],
+    "LAYER": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "HEI": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "B3": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "IP": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "GPS": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "SHELL": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "KAITO": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "RED": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "VIC": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "EPIC": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "BMT": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "MUBARAK": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "FORM": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "BID": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "TUT": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "BROCCOLI714": [
+      "Binance"
+    ],
+    "BROCCOLIF3B": [
+      "MEXC",
+      "Binance"
+    ],
+    "SIREN": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "BANANAS31": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "BR": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "PLUME": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "NIL": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "PARTI": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "JELLYJELLY": [
+      "OKX",
+      "Binance",
+      "Bybit",
+      "MEXC"
+    ],
+    "MAVIA": [
+      "MEXC",
+      "Binance",
+      "Bybit"
+    ],
+    "PAXG": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "WAL": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "FUN": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "MLN": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "GUN": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "ATH": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "BABY": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "FORTH": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "PROMPT": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "XCN": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "STO": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "FHE": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "KERNEL": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "WCT": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "INIT": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "AERGO": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "BANK": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "EPT": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "DEEP": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "HYPER": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "FIS": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "JST": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "SIGN": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "PUNDIX": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "CTK": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "AIOT": [
+      "MEXC",
+      "Binance"
+    ],
+    "DOLO": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "HAEDAL": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "SXT": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "ASR": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "ALPINE": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "B2": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "MILK": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "SYRUP": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "OBOL": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "DOOD": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "OG": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "ZKJ": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "SKYAI": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "NXPC": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "CVC": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "AGT": [
+      "MEXC",
+      "Binance"
+    ],
+    "AWE": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "B": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "SOON": [
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "HUMA": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "A": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "SOPH": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "MERL": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "HYPE": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "BDXN": [
+      "MEXC",
+      "Binance"
+    ],
+    "PUFFER": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "PORT3": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "1000000BOB": [
+      "Binance"
+    ],
+    "LA": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "SKATE": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "HOME": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "RESOLV": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "TAIKO": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "SQD": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "PUMPBTC": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "SPK": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "MYX": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "F": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "NEWT": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "DMC": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "H": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "OL": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "SAHARA": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "ICNT": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "BULLA": [
+      "MEXC",
+      "Binance"
+    ],
+    "IDOL": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "M": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "TANSSI": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "PUMP": [
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "CROSS": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "AIN": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "C": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "VELVET": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "TAC": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "ERA": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "TA": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "CVX": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "SLP": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "ZORA": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "TAG": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "ZRC": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "ESPORTS": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "TREE": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "A2Z": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "PLAY": [
+      "MEXC",
+      "Binance"
+    ],
+    "NAORIS": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "TOWNS": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "PROVE": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "ALL": [
+      "MEXC",
+      "Binance"
+    ],
+    "IN": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "YALA": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "CARV": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "AIO": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "XNY": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "USELESS": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "DAM": [
+      "MEXC",
+      "Binance",
+      "Bybit"
+    ],
+    "CUDIS": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "SAPIEN": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "XPL": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "WLFI": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "SOMI": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "BAS": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "BTR": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "MITO": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "HEMI": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "LINEA": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "Q": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "ARIA": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "TAKE": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "PTB": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "OPEN": [
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "FLOCK": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "SKY": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "AVNT": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "HOLO": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "XPIN": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "UB": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "ZKC": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "TOSHI": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "STBL": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "0G": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "AIA": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "BARD": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "ASTER": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "TRADOOR": [
+      "MEXC",
+      "Binance"
+    ],
+    "BLESS": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "FLUID": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "COAI": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "HANA": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "MIRA": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "AKE": [
+      "MEXC",
+      "Binance",
+      "Bybit"
+    ],
+    "ORDER": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "LIGHT": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "XAN": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "FF": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "VFY": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "EDEN": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "NOM": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "TRUTH": [
+      "MEXC",
+      "Binance"
+    ],
+    "2Z": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "EVAA": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "LYN": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "KGEN": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "4": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "GIGGLE": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "MON": [
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "YB": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "MET": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "EUL": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "ENSO": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "CLO": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "RECALL": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "ZBT": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "LAB": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "RIVER": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "RVV": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "币安人生": [
+      "Binance"
+    ],
+    "BLUAI": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "TURTLE": [
+      "MEXC",
+      "Binance",
+      "OKX",
+      "Bitget"
+    ],
+    "APR": [
+      "Bitget",
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "OKX"
+    ],
+    "ON": [
+      "MEXC",
+      "Binance",
+      "Bitget"
+    ],
+    "42": [
+      "MEXC",
+      "Binance"
+    ],
+    "COMMON": [
+      "MEXC",
+      "Binance",
+      "Bybit",
+      "Bitget"
+    ],
+    "1000000BABYDOGE": [
+      "MEXC",
+      "Bybit"
+    ],
+    "1000000CHEEMS": [
+      "Bybit"
+    ],
+    "10000ELON": [
+      "Bybit",
+      "Bitget"
+    ],
+    "10000QUBIC": [
+      "Bybit"
+    ],
+    "10000SATS": [
+      "Bybit"
+    ],
+    "1000BTT": [
+      "MEXC",
+      "Bybit"
+    ],
+    "1000NEIROCTO": [
+      "Bybit"
+    ],
+    "1000TAG": [
+      "Bybit"
+    ],
+    "1000TOSHI": [
+      "Bybit"
+    ],
+    "1000TURBO": [
+      "Bybit"
+    ],
+    "A8": [
+      "MEXC",
+      "Bybit"
+    ],
+    "AGI": [
+      "MEXC",
+      "Bybit",
+      "Bitget"
+    ],
+    "AIOZ": [
+      "MEXC",
+      "Bybit",
+      "Bitget"
+    ],
+    "ALEO": [
+      "MEXC",
+      "Bybit"
+    ],
+    "ALU": [
+      "MEXC",
+      "Bybit"
+    ],
+    "APEX": [
+      "MEXC",
+      "Bybit"
+    ],
+    "ASP": [
+      "MEXC",
+      "Bybit",
+      "Bitget"
+    ],
+    "AUDIO": [
+      "MEXC",
+      "Bybit",
+      "Bitget"
+    ],
+    "AVL": [
+      "MEXC",
+      "Bybit",
+      "Bitget"
+    ],
+    "BEAM": [
+      "Bybit",
+      "Bitget"
+    ],
+    "BLAST": [
+      "MEXC",
+      "Bybit",
+      "Bitget"
+    ],
+    "BOBA": [
+      "MEXC",
+      "Bybit"
+    ],
+    "BROCCOLI": [
+      "MEXC",
+      "Bybit",
+      "Bitget"
+    ],
+    "BSU": [
+      "MEXC",
+      "Bybit"
+    ],
+    "CAMP": [
+      "MEXC",
+      "Bybit",
+      "Bitget"
+    ],
+    "CLANKER": [
+      "MEXC",
+      "Bybit",
+      "Bitget"
+    ],
+    "CLOUD": [
+      "MEXC",
+      "Bybit"
+    ],
+    "COOK": [
+      "MEXC",
+      "Bybit"
+    ],
+    "CORE": [
+      "MEXC",
+      "OKX",
+      "Bybit",
+      "Bitget"
+    ],
+    "CRO": [
+      "MEXC",
+      "OKX",
+      "Bybit",
+      "Bitget"
+    ],
+    "CTC": [
+      "MEXC",
+      "OKX",
+      "Bybit",
+      "Bitget"
+    ],
+    "DBR": [
+      "MEXC",
+      "Bybit",
+      "Bitget"
+    ],
+    "DGB": [
+      "MEXC",
+      "Bybit"
+    ],
+    "DODO": [
+      "MEXC",
+      "Bybit"
+    ],
+    "DOG": [
+      "MEXC",
+      "Bybit",
+      "Bitget"
+    ],
+    "ELX": [
+      "MEXC",
+      "Bybit",
+      "Bitget"
+    ],
+    "ES": [
+      "MEXC",
+      "Bybit",
+      "Bitget"
+    ],
+    "ETHBTC": [
+      "Bybit"
+    ],
+    "FLR": [
+      "MEXC",
+      "Bybit"
+    ],
+    "FWOG": [
+      "MEXC",
+      "Bybit",
+      "Bitget"
+    ],
+    "GIGA": [
+      "MEXC",
+      "Bybit",
+      "Bitget"
+    ],
+    "GLMR": [
+      "MEXC",
+      "Bybit"
+    ],
+    "GNO": [
+      "MEXC",
+      "Bybit",
+      "Bitget"
+    ],
+    "GODS": [
+      "MEXC",
+      "Bybit",
+      "Bitget"
+    ],
+    "HIFI": [
+      "MEXC",
+      "Bybit"
+    ],
+    "HNT": [
+      "MEXC",
+      "Bybit",
+      "Bitget"
+    ],
+    "HPOS10I": [
+      "Bybit"
+    ],
+    "IDEX": [
+      "MEXC",
+      "Bybit"
+    ],
+    "L3": [
+      "MEXC",
+      "Bybit"
+    ],
+    "MNT": [
+      "MEXC",
+      "Bybit"
+    ],
+    "NS": [
+      "MEXC",
+      "Bybit",
+      "Bitget"
+    ],
+    "OBT": [
+      "MEXC",
+      "Bybit",
+      "Bitget"
+    ],
+    "OKB": [
+      "MEXC",
+      "OKX",
+      "Bybit"
+    ],
+    "ORBS": [
+      "MEXC",
+      "Bybit"
+    ],
+    "PEAQ": [
+      "MEXC",
+      "Bybit",
+      "Bitget"
+    ],
+    "PRCL": [
+      "MEXC",
+      "OKX",
+      "Bybit",
+      "Bitget"
+    ],
+    "PUMPFUN": [
+      "MEXC",
+      "Bybit"
+    ],
+    "PYR": [
+      "MEXC",
+      "Bybit",
+      "Bitget"
+    ],
+    "RAD": [
+      "MEXC",
+      "Bybit",
+      "Bitget"
+    ],
+    "RAYDIUM": [
+      "Bybit"
+    ],
+    "REQ": [
+      "MEXC",
+      "Bybit"
+    ],
+    "RLUSD": [
+      "Bybit"
+    ],
+    "ROAM": [
+      "MEXC",
+      "Bybit",
+      "Bitget"
+    ],
+    "RSS3": [
+      "MEXC",
+      "Bybit",
+      "Bitget"
+    ],
+    "SAROS": [
+      "MEXC",
+      "Bybit"
+    ],
+    "SC": [
+      "MEXC",
+      "Bybit"
+    ],
+    "SD": [
+      "MEXC",
+      "Bybit",
+      "Bitget"
+    ],
+    "SHIB1000": [
+      "Bybit"
+    ],
+    "SNT": [
+      "MEXC",
+      "Bybit",
+      "Bitget"
+    ],
+    "SOLAYER": [
+      "Bybit"
+    ],
+    "BONK": [
+      "OKX"
+    ],
+    "CAT": [
+      "MEXC",
+      "OKX"
+    ],
+    "FLOKI": [
+      "MEXC",
+      "OKX",
+      "Bitget"
+    ],
+    "LUNA": [
+      "OKX",
+      "Bitget"
+    ],
+    "MOG": [
+      "OKX"
+    ],
+    "PEPE": [
+      "MEXC",
+      "OKX",
+      "Bitget"
+    ],
+    "PI": [
+      "MEXC",
+      "OKX",
+      "Bitget"
+    ],
+    "RAY": [
+      "MEXC",
+      "OKX",
+      "Bitget"
+    ],
+    "SATS": [
+      "MEXC",
+      "OKX"
+    ],
+    "SHIB": [
+      "MEXC",
+      "OKX",
+      "Bitget"
+    ],
+    "XAUT": [
+      "MEXC",
+      "OKX",
+      "Bitget"
+    ],
+    "ZENT": [
+      "MEXC",
+      "OKX"
+    ],
+    "TRUMPOFFICIAL": [
+      "MEXC"
+    ],
+    "MAT": [
+      "MEXC"
+    ],
+    "PAYAI": [
+      "MEXC"
+    ],
+    "XNAP": [
+      "MEXC"
+    ],
+    "PING": [
+      "MEXC"
+    ],
+    "SUOLALA": [
+      "MEXC"
+    ],
+    "CHEEMS": [
+      "MEXC"
+    ],
+    "GP": [
+      "MEXC"
+    ],
+    "BAGWORK": [
+      "MEXC"
+    ],
+    "STARTUP": [
+      "MEXC"
+    ],
+    "BLOCK": [
+      "MEXC"
+    ],
+    "TONCOIN": [
+      "MEXC"
+    ],
+    "REX": [
+      "MEXC"
+    ],
+    "MEMERUSH": [
+      "MEXC"
+    ],
+    "MMT": [
+      "MEXC"
+    ],
+    "PSTAKE": [
+      "MEXC"
+    ],
+    "SVSA": [
+      "MEXC"
+    ],
+    "P": [
+      "MEXC"
+    ],
+    "CORL": [
+      "MEXC"
+    ],
+    "KIND": [
+      "MEXC"
+    ],
+    "PALU": [
+      "MEXC"
+    ],
+    "RAIL": [
+      "MEXC"
+    ],
+    "MEGA": [
+      "MEXC"
+    ],
+    "CGN": [
+      "MEXC"
+    ],
+    "LMTS": [
+      "MEXC"
+    ],
+    "FILECOIN": [
+      "MEXC"
+    ],
+    "BNBHOLDER": [
+      "MEXC"
+    ],
+    "SWTCH": [
+      "MEXC",
+      "Bitget"
+    ],
+    "HSK": [
+      "MEXC"
+    ],
+    "CYPR": [
+      "MEXC"
+    ],
+    "BOT": [
+      "MEXC"
+    ],
+    "HAJIMI": [
+      "MEXC"
+    ],
+    "SUBHUB": [
+      "MEXC"
+    ],
+    "CPOOL": [
+      "MEXC",
+      "Bitget"
+    ],
+    "NEET": [
+      "MEXC"
+    ],
+    "SUPRA": [
+      "MEXC"
+    ],
+    "SOONNETWORK": [
+      "MEXC"
+    ],
+    "PUP": [
+      "MEXC"
+    ],
+    "AT": [
+      "MEXC"
+    ],
+    "VELO": [
+      "MEXC",
+      "Bitget"
+    ],
+    "CDL": [
+      "MEXC"
+    ],
+    "MORI": [
+      "MEXC"
+    ],
+    "REAL1": [
+      "MEXC"
+    ],
+    "XCX": [
+      "MEXC",
+      "Bitget"
+    ],
+    "NOBODY": [
+      "MEXC"
+    ],
+    "UNITE": [
+      "MEXC"
+    ],
+    "BELIEVE": [
+      "MEXC"
+    ],
+    "OPENLEDGER": [
+      "MEXC"
+    ],
+    "ZKSYNC": [
+      "MEXC"
+    ],
+    "LUNC": [
+      "MEXC",
+      "Bitget"
+    ],
+    "ANOME": [
+      "MEXC"
+    ],
+    "QUBIC": [
+      "MEXC"
+    ],
+    "BOOST": [
+      "MEXC"
+    ],
+    "BIANRENSHENG": [
+      "MEXC"
+    ],
+    "TRILLIONS": [
+      "MEXC"
+    ],
+    "KEFUXIAOHE": [
+      "MEXC"
+    ],
+    "GROK": [
+      "MEXC"
+    ],
+    "MONAD": [
+      "MEXC"
+    ],
+    "CLASH": [
+      "MEXC"
+    ],
+    "AMP": [
+      "MEXC",
+      "Bitget"
+    ],
+    "CARDS": [
+      "MEXC"
+    ],
+    "ZBCN": [
+      "MEXC",
+      "Bitget"
+    ],
+    "NEIROCTO": [
+      "MEXC",
+      "Bitget"
+    ],
+    "JPY": [
+      "MEXC"
+    ],
+    "WBAI": [
+      "MEXC"
+    ],
+    "BAKE": [
+      "MEXC"
+    ],
+    "DEVVE": [
+      "MEXC"
+    ],
+    "ELON": [
+      "MEXC"
+    ],
+    "DSYNC": [
+      "MEXC"
+    ],
+    "ARCSOL": [
+      "MEXC"
+    ],
+    "SUNDOG": [
+      "MEXC",
+      "Bitget"
+    ],
+    "PAAL": [
+      "MEXC"
+    ],
+    "XDC": [
+      "MEXC",
+      "Bitget"
+    ],
+    "AURASOL": [
+      "MEXC"
+    ],
+    "LUNANEW": [
+      "MEXC"
+    ],
+    "ICE": [
+      "MEXC"
+    ],
+    "FTT": [
+      "MEXC"
+    ],
+    "TAI": [
+      "MEXC",
+      "Bitget"
+    ],
+    "MANYU": [
+      "MEXC"
+    ],
+    "XCH": [
+      "MEXC"
+    ],
+    "XIUXIAN": [
+      "MEXC"
+    ],
+    "XEC": [
+      "MEXC"
+    ],
+    "AIC": [
+      "MEXC"
+    ],
+    "ZEUS": [
+      "MEXC"
+    ],
+    "EUR": [
+      "MEXC"
+    ],
+    "CULT": [
+      "MEXC"
+    ],
+    "ULTI": [
+      "MEXC"
+    ],
+    "RBNT": [
+      "MEXC"
+    ],
+    "HARRY": [
+      "MEXC"
+    ],
+    "ULTIMA": [
+      "MEXC"
+    ],
+    "RACA": [
+      "MEXC"
+    ],
+    "MAIGA": [
+      "MEXC"
+    ],
+    "TESLA": [
+      "MEXC"
+    ],
+    "POP": [
+      "MEXC"
+    ],
+    "BLUE": [
+      "MEXC",
+      "Bitget"
+    ],
+    "NUMI": [
+      "MEXC"
+    ],
+    "CSPR": [
+      "MEXC"
+    ],
+    "PIPE": [
+      "MEXC"
+    ],
+    "NAVX": [
+      "MEXC",
+      "Bitget"
+    ],
+    "WAVES": [
+      "MEXC",
+      "Bitget"
+    ],
+    "MAMO": [
+      "MEXC"
+    ],
+    "NVIDIA": [
+      "MEXC"
+    ],
+    "YZY": [
+      "MEXC",
+      "Bitget"
+    ],
+    "BOBBSC": [
+      "MEXC"
+    ],
+    "MDT": [
+      "MEXC",
+      "Bitget"
+    ],
+    "AMDSTOCK": [
+      "MEXC"
+    ],
+    "ACS": [
+      "MEXC"
+    ],
+    "X": [
+      "MEXC",
+      "Bitget"
+    ],
+    "PLTRSTOCK": [
+      "MEXC"
+    ],
+    "WIN": [
+      "MEXC"
+    ],
+    "BAR": [
+      "MEXC"
+    ],
+    "LAVA": [
+      "MEXC"
+    ],
+    "XNO": [
+      "MEXC"
+    ],
+    "XION": [
+      "MEXC",
+      "Bitget"
+    ],
+    "GBP": [
+      "MEXC"
+    ],
+    "RON": [
+      "MEXC",
+      "Bitget"
+    ],
+    "IKA": [
+      "MEXC",
+      "Bitget"
+    ],
+    "AMZNSTOCK": [
+      "MEXC"
+    ],
+    "FORT": [
+      "MEXC"
+    ],
+    "AAPLSTOCK": [
+      "MEXC"
+    ],
+    "U": [
+      "MEXC",
+      "Bitget"
+    ],
+    "MNDE": [
+      "MEXC"
+    ],
+    "AA": [
+      "MEXC"
+    ],
+    "FARM": [
+      "MEXC"
+    ],
+    "TFUEL": [
+      "MEXC"
+    ],
+    "POND": [
+      "MEXC"
+    ],
+    "MGO": [
+      "MEXC"
+    ],
+    "COINBASE": [
+      "MEXC"
+    ],
+    "METASTOCK": [
+      "MEXC"
+    ],
+    "GOOGLSTOCK": [
+      "MEXC"
+    ],
+    "MIRROR": [
+      "MEXC"
+    ],
+    "LMWR": [
+      "MEXC"
+    ],
+    "CITY": [
+      "MEXC"
+    ],
+    "WMTX": [
+      "MEXC"
+    ],
+    "AUD": [
+      "MEXC"
+    ],
+    "NFLXSTOCK": [
+      "MEXC"
+    ],
+    "MSTRSTOCK": [
+      "MEXC"
+    ],
+    "IQ": [
+      "MEXC"
+    ],
+    "BRL": [
+      "MEXC"
+    ],
+    "LAZIO": [
+      "MEXC"
+    ],
+    "CHF": [
+      "MEXC"
+    ],
+    "TRY": [
+      "MEXC"
+    ],
+    "CRCLSTOCK": [
+      "MEXC"
+    ],
+    "RSC": [
+      "MEXC"
+    ],
+    "QKC": [
+      "MEXC"
+    ],
+    "MSFTSTOCK": [
+      "MEXC"
+    ],
+    "ORCLSTOCK": [
+      "MEXC"
+    ],
+    "APPSTOCK": [
+      "MEXC"
+    ],
+    "BABASTOCK": [
+      "MEXC"
+    ],
+    "SYND": [
+      "MEXC"
+    ],
+    "RION": [
+      "MEXC"
+    ],
+    "STRIKE": [
+      "MEXC"
+    ],
+    "CAD": [
+      "MEXC"
+    ],
+    "AVGOSTOCK": [
+      "MEXC"
+    ],
+    "EXO": [
+      "MEXC"
+    ],
+    "ADBESTOCK": [
+      "MEXC"
+    ],
+    "STRAX": [
+      "MEXC"
+    ],
+    "ROBINHOOD": [
+      "MEXC"
+    ],
+    "FIGSTOCK": [
+      "MEXC"
+    ],
+    "MCDSTOCK": [
+      "MEXC"
+    ],
+    "SPARK": [
+      "MEXC"
+    ],
+    "XDOG": [
+      "MEXC"
+    ],
+    "DONKEY": [
+      "MEXC"
+    ],
+    "GATA": [
+      "MEXC"
+    ],
+    "LOOKS": [
+      "Bitget"
+    ],
+    "BGB": [
+      "Bitget"
+    ],
+    "AVAIL": [
+      "Bitget"
+    ],
+    "SWEAT": [
+      "Bitget"
+    ],
+    "1MCHEEMS": [
+      "Bitget"
+    ],
+    "FUEL": [
+      "Bitget"
+    ],
+    "BGSC": [
+      "Bitget"
+    ],
+    "TSTBSC": [
+      "Bitget"
+    ],
+    "CRCL": [
+      "Bitget"
+    ],
+    "NVDA": [
+      "Bitget"
+    ],
+    "TSLA": [
+      "Bitget"
+    ],
+    "AAPL": [
+      "Bitget"
+    ],
+    "GOOGL": [
+      "Bitget"
+    ],
+    "AMZN": [
+      "Bitget"
+    ],
+    "META": [
+      "Bitget"
+    ],
+    "MCD": [
+      "Bitget"
+    ],
+    "HOOD": [
+      "Bitget"
+    ],
+    "COIN": [
+      "Bitget"
+    ],
+    "MSTR": [
+      "Bitget"
+    ],
+    "IBM": [
+      "Bitget"
+    ],
+    "INTC": [
+      "Bitget"
+    ],
+    "BABA": [
+      "Bitget"
+    ],
+    "ASML": [
+      "Bitget"
+    ],
+    "ARM": [
+      "Bitget"
+    ],
+    "PLTR": [
+      "Bitget"
+    ],
+    "SLV": [
+      "Bitget"
+    ],
+    "ORCL": [
+      "Bitget"
+    ],
+    "GE": [
+      "Bitget"
+    ],
+    "APP": [
+      "Bitget"
+    ],
+    "GME": [
+      "Bitget"
+    ],
+    "RIOT": [
+      "Bitget"
+    ],
+    "MRVL": [
+      "Bitget"
+    ],
+    "PORTALS": [
+      "Bitget"
+    ],
+    "MSFT": [
+      "Bitget"
+    ]
+  },
+  "timestamp": "2025-10-28T02:38:26.970802",
+  "total_tokens": 808
+}
